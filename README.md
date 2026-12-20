@@ -31,12 +31,10 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1031" height="757" alt="0a741830-8ade-4944-b611-7f202275e1f3" src="https://github.com/user-attachments/assets/a0221874-4a16-41d6-8d48-8cc789013f40" />
 
 ### Output:
-<img width="1312" height="737" alt="c15c9ad4-2216-4e04-ae48-124a5f4455ad" src="https://github.com/user-attachments/assets/21f433f5-ac0a-4df3-8077-ffbff112d3c6" />
-<img width="1600" height="900" alt="5d9512d5-e289-41e1-a702-9b4f1ee0e063" src="https://github.com/user-attachments/assets/1e393576-9289-4791-ba1d-85b88d7b2727" />
-<img width="1597" height="875" alt="bb0649bd-6c25-43f2-b1bd-5aa67e5ec7fe" src="https://github.com/user-attachments/assets/9cc05e1e-65a6-404d-80d7-73faadd9f4ef" />
-
+<img width="637" height="467" alt="8b592bb5-6c9e-4e49-9750-ae3735b42831" src="https://github.com/user-attachments/assets/70a0808a-88e7-48ba-a927-732455eb3894" />
 
 ### Name:
 ### Register Number:
